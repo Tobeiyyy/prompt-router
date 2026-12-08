@@ -4,6 +4,10 @@ What changed for you as a user, newest first.
 
 To update, see [Install](README.md#install).
 
+## 4.0.6 · 2026-12-08
+
+- Say "Go" and ask for an assistant that depends on facts only you have, such as a customer service chatbot, and you get it in two parts: a first message and instructions that make the assistant ask you for those facts itself. Before, you got one prompt with blanks in brackets to fill in.
+
 ## 4.0.5 · 2026-12-05
 
 - Paste a prompt and say "make this better", and you get the audit right away, with one question for an example of a bad result in its last line. Before, it asked two or three questions and delivered nothing.

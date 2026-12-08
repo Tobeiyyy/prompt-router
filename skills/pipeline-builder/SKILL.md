@@ -148,7 +148,7 @@ rebuild recommended" as a legitimate audit outcome.
 - Scenario B sub-paths, tested in this order:
   - Verification request: the user returns the artifact after an EDITS delivery ("like this?", "check", a bare re-paste) → diff work, no new findings.
   - Failure report: observed misbehavior ("it keeps doing X") with no prescribed fix → root-cause trace before any edit; a prescribed fix still gets the trace; the fix touches only the lines the trace shows as the cause, and a merely suspected line is named, never edited.
-  - Port: a target platform is named with "port / convert / adapt for / make this work in" → Porting Checklist instead of the audit.
+  - Port: a target platform is named with "port / convert / adapt for / make this work in" → the port instead of the audit.
   - Edit/Revision: a targeted change to a named section, behavior, or rule → the edit alone, delivered by the length rule under Phase 4.
   - Audit (default): a vague "make this better" → when neither the paste nor the request shows what the artifact is for, one short round of at most three asks first; then the full audit at the ladder tier the artifact warrants → Evaluation Report: one-line verdict, findings ranked by severity, recommended action.
   - Edit vs audit unclear → ask once: "Full audit-and-rebuild, or surgical edits to specific sections?"
@@ -467,7 +467,10 @@ confirm actually hold for their workflow)]
 A card adds to the text above for its type. Where the two collide, the card wins. One exception:
 when the request opens with "Go" or "Proceed", build at once; what a card would ask first
 becomes an assumption stated on top of the delivery, with one line on what the owner's real
-material would improve.
+material would improve. The mode rule above holds under "Go" as well: an assistant with three
+or more owner-specific points still open is built in two parts, a first message and the
+instructions, and the instructions carry the interview that collects those points, written
+out in full.
 
 ### Every build
 
