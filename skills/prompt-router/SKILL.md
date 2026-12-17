@@ -37,7 +37,9 @@ thing.
    nothing ready-made was found). A chat skill → `skill-builder`. A pipeline (several steps,
    stations or prompts that feed each other: the user asks for them, or the job as described
    plainly runs through several tools, people or scheduled runs, such as mail in, drafts, an
-   approval, publishing and a report; a single run with one job is not a pipeline) →
+   approval, publishing and a report, or a draft that recurs has to be judged before it goes
+   out, also when they ask for one prompt that grades itself; a single run with one job is not
+   a pipeline) →
    `pipeline-builder`. A test set → `test-set-builder`. A task that runs by itself (a Cowork
    task, a scheduled run, a prompt for an agent that acts) → `agent-task-builder`. Everything
    else → `prompt-builder`: a prompt, an assistant or system prompt, a prompt inside a script

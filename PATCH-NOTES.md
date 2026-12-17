@@ -4,6 +4,13 @@ What changed for you as a user, newest first.
 
 To update, see [Install](README.md#install).
 
+## 4.0.7 · 2026-12-17
+
+- Say "Go" and ask for a pipeline of up to three steps, and you get every step in full right away. Before, it could stop at the plan and wait for a second "Go".
+- Ask for something that writes a text regularly and has to judge it before it goes out, such as a weekly post, and the judging becomes a step of its own. Before, one prompt often graded its own text.
+- Paste a prompt that already works and ask for an audit, and the answer can now be "good as it is". Before, you got a rewritten version even when nothing was broken.
+- When your prompt leaves a decision to you or has a gap that looks intended, the fixer asks you first. Before, it filled the gap itself.
+
 ## 4.0.6 · 2026-12-08
 
 - Say "Go" and ask for an assistant that depends on facts only you have, such as a customer service chatbot, and you get it in two parts: a first message and instructions that make the assistant ask you for those facts itself. Before, you got one prompt with blanks in brackets to fill in.

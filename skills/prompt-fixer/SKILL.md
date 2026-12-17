@@ -456,6 +456,14 @@ Ask:
 Build:
 - Never write in an owner fact the owner did not give (a number, a name, a limit, a contact).
   On `you pick`, select, and never tighten a rule beyond the owner's own words.
+- When the thing judges its own draft (finds faults, grades, clears it for publishing), the
+  judging is a step of its own after the draft, best in a fresh session that gets only the
+  material, the draft and a list of what counts as a fault. In the same reply the writer
+  misses most of its own faults. Where no person sends the second step (a script, a
+  scheduled run), it is a second call.
+- When you or the owner test what you built, the test runs in a fresh session that has seen
+  neither this conversation nor the build, and the results are judged in another one, on a
+  different model where one is at hand.
 
 Check before handing over:
 - Go through every rule the owner stated, one by one, against the finished thing: each is in
@@ -481,6 +489,25 @@ Ask first:
 Build:
 - A part an audit finds missing comes back in its original wording, or is asked for. Never
   in a new shape of your own.
+- Every edit answers a fault with a named bad result that somebody has seen or that follows
+  from the text itself (two rules collide, the output form lacks what a later step reads).
+  What you only expect of models in general (they cut long lists short, they reword quotes)
+  is no fault: it gets at most one line and no edit. Wording that is merely short or open
+  stays as it stands. When an audit finds no such fault, its verdict is "good as it is",
+  the reply stays under about 120 words and holds no new version. A line that makes every
+  answer longer (a record of decisions, a summary, an extra table) goes in only against a
+  bad result somebody has seen.
+- What the text leaves to a person stays with that person. Where the data raises a question
+  the text does not settle (two spellings of one status, double rows, what counts as a
+  success), the repair is a stop: the model shows the readings with their results and asks.
+  A rule that lets the model settle it alone goes in only when the owner orders it or
+  nobody is there to answer.
+- A gap can be the point of the text: an exercise, a demo, a trial of what a model does with
+  too little. Signs are a ban on questions or on naming assumptions, and a later prompt that
+  asks what was guessed. On such a sign, ask whether the gap is on purpose before you close
+  it, also when the request is only "fix this".
+- The text works on a file you did not get: ask for the file along with the audit and name
+  the findings that rest on it.
 
 Hand over:
 - When a verdict comes from reading only, with no run on real inputs, state so.

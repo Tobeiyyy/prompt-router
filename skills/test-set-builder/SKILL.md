@@ -327,6 +327,14 @@ Ask:
 Build:
 - Never write in an owner fact the owner did not give (a number, a name, a limit, a contact).
   On `you pick`, select, and never tighten a rule beyond the owner's own words.
+- When the thing judges its own draft (finds faults, grades, clears it for publishing), the
+  judging is a step of its own after the draft, best in a fresh session that gets only the
+  material, the draft and a list of what counts as a fault. In the same reply the writer
+  misses most of its own faults. Where no person sends the second step (a script, a
+  scheduled run), it is a second call.
+- When you or the owner test what you built, the test runs in a fresh session that has seen
+  neither this conversation nor the build, and the results are judged in another one, on a
+  different model where one is at hand.
 
 Check before handing over:
 - Go through every rule the owner stated, one by one, against the finished thing: each is in
@@ -362,6 +370,13 @@ Hand over:
 ### Pipeline
 
 Build:
+- A draft that recurs and has to be judged before it goes out (facts, spoilers, good enough to
+  publish) is reason enough for a station of its own, also when no other reason for a split
+  holds. Two stations are enough: one writes, one judges.
+- The request opened with "Go" or "Proceed" and the pipeline has at most three stations: that
+  word is the approval. The same reply holds the station map in a few lines and then every
+  station in full, with no second "Go" asked for. With four or more stations, or a station
+  that sends, pays or publishes without a person in between, the approval gate stays.
 - A station that is software or a piece of a Claude Code setup (a script, a git or Claude Code
   hook, a subagent, a plugin, an MCP server, an app) is not yours to write. Keep it in the plan
   with its hand-over contract, then hand it back: the request for that station, with the
