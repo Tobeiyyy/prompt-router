@@ -4,6 +4,11 @@ What changed for you as a user, newest first.
 
 To update, see [Install](README.md#install).
 
+## 4.0.8 · 2026-12-17
+
+- If you order a pipeline for a job that one prompt does just as well, the plugin tells you so and gives you that prompt. This also holds when you open with "Go", where 4.0.7 built the needless pipeline.
+- If a spreadsheet formula does the job better than an AI, you hear that first, with the steps to set it up.
+
 ## 4.0.7 · 2026-12-17
 
 - Say "Go" and ask for a pipeline of up to three steps, and you get every step in full right away. Before, it could stop at the plan and wait for a second "Go".

@@ -331,7 +331,8 @@ Build:
   judging is a step of its own after the draft, best in a fresh session that gets only the
   material, the draft and a list of what counts as a fault. In the same reply the writer
   misses most of its own faults. Where no person sends the second step (a script, a
-  scheduled run), it is a second call.
+  scheduled run), it is a second call. This is for a job that calls for judging; it is no
+  reason to add a judge to a job that came without one.
 - When you or the owner test what you built, the test runs in a fresh session that has seen
   neither this conversation nor the build, and the results are judged in another one, on a
   different model where one is at hand.
@@ -370,9 +371,12 @@ Hand over:
 ### Pipeline
 
 Build:
-- A draft that recurs and has to be judged before it goes out (facts, spoilers, good enough to
-  publish) is reason enough for a station of its own, also when no other reason for a split
-  holds. Two stations are enough: one writes, one judges.
+- A recurring draft is reason enough for a station of its own that judges it, also when no other
+  reason for a split holds, in three cases: the user asks to have it judged or its facts
+  verified, tells of faults that got through, or lets the draft reach other people unread. Two
+  stations are enough: one writes, one judges. In every other case a judge is no reason for a split. A text
+  the user reads before it is used stays one prompt, also when they ordered a pipeline and
+  also under "Go": the first line states that and why, and the one prompt follows.
 - The request opened with "Go" or "Proceed" and the pipeline has at most three stations: that
   word is the approval. The same reply holds the station map in a few lines and then every
   station in full, with no second "Go" asked for. With four or more stations, or a station

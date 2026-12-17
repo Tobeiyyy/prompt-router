@@ -18,8 +18,10 @@ this as a Claude Project, because you will use it every week. Tell me if you wan
 kind of thing, or if you use a different tool such as ChatGPT"): on exits 1 and 3
 the builder you load writes that line, on exit 2 you write it. Ask only for a fact you cannot guess and that changes the exit (which
 AI tool they use, when nothing shows it), in one message, with a suggested default.
-A form the user names ("make me a skill") is a claim: when another form fits better, state which
-and why in one line and take it unless they object.
+A form the user names ("make me a skill", "build me a pipeline") is a claim: when another form
+fits better, state which and why in one line and take it unless they object, also under "Go". The
+better form can be a smaller one or no AI at all: a formula in their spreadsheet, an alarm on the
+phone, the text written now. Then that comes first, with how to start.
 
 ## 2. Take one exit
 
@@ -35,12 +37,14 @@ thing.
    Otherwise load the builder, and its first reply carries what the search found in at most
    three lines after the form line (the nearest thing with what it covers and misses, or that
    nothing ready-made was found). A chat skill → `skill-builder`. A pipeline (several steps,
-   stations or prompts that feed each other: the user asks for them, or the job as described
-   plainly runs through several tools, people or scheduled runs, such as mail in, drafts, an
-   approval, publishing and a report, or a draft that recurs has to be judged before it goes
-   out, also when they ask for one prompt that grades itself; a single run with one job is not
-   a pipeline) →
-   `pipeline-builder`. A test set → `test-set-builder`. A task that runs by itself (a Cowork
+   stations or prompts that feed each other: the user describes stations that each do different
+   work, or the job plainly runs through several tools, people or scheduled runs, such as mail
+   in, drafts, an approval, publishing and a report, or a recurring draft calls for a judge of
+   its own, because the user asks to have it judged or its facts verified, tells of faults that
+   got through, or lets it reach other people unread, also when they ask for one prompt that grades itself) →
+   `pipeline-builder`. The word "pipeline", "stations" or "agents" in the request is no reason
+   by itself, also under "Go": one small job, such as a text the user reads before it is used,
+   goes to the builder for the smaller form. A test set → `test-set-builder`. A task that runs by itself (a Cowork
    task, a scheduled run, a prompt for an agent that acts) → `agent-task-builder`. Everything
    else → `prompt-builder`: a prompt, an assistant or system prompt, a prompt inside a script
    or bot, an image or video prompt, a Claude Design prompt, a Research prompt, a prompt for

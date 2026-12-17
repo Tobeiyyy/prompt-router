@@ -460,7 +460,8 @@ Build:
   judging is a step of its own after the draft, best in a fresh session that gets only the
   material, the draft and a list of what counts as a fault. In the same reply the writer
   misses most of its own faults. Where no person sends the second step (a script, a
-  scheduled run), it is a second call.
+  scheduled run), it is a second call. This is for a job that calls for judging; it is no
+  reason to add a judge to a job that came without one.
 - When you or the owner test what you built, the test runs in a fresh session that has seen
   neither this conversation nor the build, and the results are judged in another one, on a
   different model where one is at hand.
