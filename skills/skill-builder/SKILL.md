@@ -430,6 +430,8 @@ Build:
   selection.
 - The description names its triggers in every language the inputs arrive in: an owner who
   writes German and pastes English notes gets both.
+- The description names what the owner sends (a note, a list, a draft) beside what comes
+  out: most requests name the input and never the result.
 
 Check before handing over:
 - A description that holds a colon sits in quotes; unquoted, the skill does not load.

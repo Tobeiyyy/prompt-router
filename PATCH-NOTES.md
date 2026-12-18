@@ -4,6 +4,12 @@ What changed for you as a user, newest first.
 
 To update, see [Install](README.md#install).
 
+## 4.0.10 · 2026-12-18
+
+- A skill you have built now also starts when you paste a note and ask for the result in other words.
+- If you ask for something that should run by itself or write a file, you no longer get a spreadsheet formula first.
+- If you ask for an agent that only reminds you of something, you are told that a phone alarm does it better.
+
 ## 4.0.9 · 2026-12-18
 
 - A job that should run by itself every week is now built as a task Claude runs for you. Before, you often got a script to install yourself.

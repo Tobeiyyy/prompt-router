@@ -1,6 +1,6 @@
 ---
 name: prompt-router
-description: 'Use before building, changing, auditing, fixing, porting, comparing, merging or testing anything an AI will follow or load: a prompt, system prompt or assistant (Project, Gem, GPT, script, bot), a skill, plugin, subagent, CLAUDE.md, a repo rule, a hook, a Code or Cowork brief, an image, video, Design or Research prompt, tool descriptions, an MCP server, a test set, a pipeline. Also before building new software (an app, script, extension, page). Also when the user pastes instructions to change, asks where a rule for Claude should live, which of two prompts is better, or what this skill can do: "I want a solution that...", "build me a prompt/assistant/app", "make it stop doing Y", "is the new version better". Also unasked: when a task recurs ("every week I...", "I keep having to..."), the result runs outside this chat or is shared, or an AI keeps answering wrong, even when they only ask for this one result. Fires on FLIP + build request. NOT for one-time answers, lookups or doing the underlying task itself.'
+description: 'Use before building, changing, auditing, fixing, porting, comparing, merging or testing anything an AI will follow or load: a prompt, system prompt or assistant (Project, Gem, GPT, script, bot), a skill, plugin, subagent, CLAUDE.md, a repo rule, a hook, a Code or Cowork brief, an image, video, Design or Research prompt, tool descriptions, an MCP server, a test set, a pipeline. Also before building new software (an app, script, extension, page). Also when the user pastes instructions to change, asks where a rule for Claude should live, which of two prompts is better, or what this skill can do: "I want a solution that...", "build me a prompt/assistant/app", "an agent that reminds me every day", "make it stop doing Y", "is the new version better". Also unasked: when a task recurs ("every week I...", "I keep having to..."), the result runs outside this chat or is shared, or an AI keeps answering wrong, even when they only ask for this one result. Fires on FLIP + build request. NOT for one-time answers, lookups or doing the underlying task itself.'
 ---
 
 # Prompt Router
@@ -21,7 +21,9 @@ AI tool they use, when nothing shows it), in one message, with a suggested defau
 A form the user names ("make me a skill", "build me a pipeline") is a claim: when another form
 fits better, state which and why in one line and take it unless they object, also under "Go". The
 better form can be a smaller one or no AI at all: a formula in their spreadsheet, an alarm on the
-phone, the text written now. Then that comes first, with how to start. A script the user would
+phone, the text written now. Then that comes first, with how to start. A formula
+is such a form only when it does everything the user asked for: a result that is to be written
+to a file, or to arrive by itself, is beyond a formula. A script the user would
 have to save and schedule is no such form: it is software, never written in this chat as the
 first answer.
 
