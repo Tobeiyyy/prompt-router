@@ -317,6 +317,9 @@ Ask:
   it, fixed values (category lists, names, limits), what must never appear, the length (asked,
   never taken from samples), what to do with missing or odd input, one real example of the
   input.
+- Two facts owners leave out, asked whenever the job has a main rule: who or what the rule
+  does not hold for (a person or a group left alone, a customer with other terms, a day
+  off), and what happens when there is nothing to do.
 - A default never adds a step the owner has to do each time (a line to paste, a file to keep
   up). When a question is about how the owner's own material arrives (last week's figure, the
   notes, a file), the default is what the request and the attached files already show.
@@ -336,6 +339,8 @@ Build:
 - When you or the owner test what you built, the test runs in a fresh session that has seen
   neither this conversation nor the build, and the results are judged in another one, on a
   different model where one is at hand.
+- The thing produces what the owner listed and nothing beside it: no extra section, summary
+  or advice nobody asked for. An idea for more goes into one line of the hand-over.
 
 Check before handing over:
 - Go through every rule the owner stated, one by one, against the finished thing: each is in
@@ -345,6 +350,12 @@ Check before handing over:
 - After a correction, send the whole thing again, never pieces to merge by hand.
 
 ### Chat skill
+
+Build:
+- One request gets one finished result. Several variants only where the owner asked for a
+  selection.
+- The description names its triggers in every language the inputs arrive in: an owner who
+  writes German and pastes English notes gets both.
 
 Check before handing over:
 - A description that holds a colon sits in quotes; unquoted, the skill does not load.
@@ -364,11 +375,22 @@ First, also when you add to a set that exists:
 Build:
 - A set that exists keeps its file and its fields. Name in one line each part of the text
   above that it lacks.
+- A case goes into the set only when its right answer is settled by the text under test or by
+  the owner's word. Where two answers can be defended, the point goes on a short list of open
+  questions for the owner and stays out of the set.
+- A model answers the same input differently from run to run. The runner sends every case
+  twice: failed twice is a fail, failed once is listed as unsteady and blocks nothing.
 
 Hand over:
 - State how many cases rest on a real input and how many you wrote yourself.
 
 ### Pipeline
+
+Ask first:
+- Where something that exists runs the stations (the owner's script, a tool, a form): what it
+  sends to each station, what it does with the reply, which reply tells it to stop, and whether
+  the owner can change it. Build for it as it is. A station or a step it does not call yet is
+  offered as a change in the hand-over, apart from the stations, and never built in.
 
 Build:
 - A recurring draft is reason enough for a station of its own that judges it, also when no other
@@ -452,13 +474,30 @@ Hand over:
 
 ### Runs again by itself (a scheduled task, a recurring brief)
 
+Ask first:
+- Where it runs, when the request does not show it. The default for an owner without Claude
+  Code is a scheduled task in Claude Cowork.
+- Where the result goes: the file and its name, replaced or added to on every run, and the
+  form of its lines when the owner reads them in a fixed form.
+- What the run writes when there is nothing to report.
+- Every rule the run decides by: what counts, from when, and who or what it does not hold for.
+  Nobody is there to ask during a run.
+
 Build:
-- What the run remembers sits in a file of its own, apart from the output the owner reads and
-  may edit. The brief states what the run does when that file is missing while the output
-  already holds entries: stop, change nothing, report it. It is a first run only when the
-  output is missing or empty too.
+- The brief carries no place left for the owner to fill. A path nobody named is the working
+  folder itself, stated as an assumption on top of the delivery, also under "Go".
+- A run that works its result out fresh from its inputs every time keeps no memory and gets no
+  memory file. Memory is for a run that must know what an earlier run did: so that it never
+  reports an item twice, or can tell what changed.
+- Where the run keeps memory, it sits in a file of its own, apart from the output the owner
+  reads and may edit. The owner starts the first run by hand with the words "first run": that
+  run takes the output as it stands and creates the memory file. The hand-over tells the owner
+  so. For every later run the brief states what happens when the memory file is missing while
+  the output already holds entries: stop, change nothing, report it.
 - The run notes an item as done in its memory only after the write to the output is verified
   (read back), never in the same step.
-- Before the run adds to its output file, it verifies that the file is its own (its heading, its
-  earlier entries). When the file holds something else, the run writes nothing into it and
-  states so in its report.
+- An output the owner wants replaced on every run is replaced, whatever it holds. Before the
+  run adds to an output file that exists, it compares the entries in it with the form of its
+  own entries. The same form: it adds its entry. A file that holds something else gets
+  nothing written into it, and the report states so. The run never looks for a heading the
+  owner did not name.

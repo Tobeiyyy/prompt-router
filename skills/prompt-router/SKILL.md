@@ -21,7 +21,9 @@ AI tool they use, when nothing shows it), in one message, with a suggested defau
 A form the user names ("make me a skill", "build me a pipeline") is a claim: when another form
 fits better, state which and why in one line and take it unless they object, also under "Go". The
 better form can be a smaller one or no AI at all: a formula in their spreadsheet, an alarm on the
-phone, the text written now. Then that comes first, with how to start.
+phone, the text written now. Then that comes first, with how to start. A script the user would
+have to save and schedule is no such form: it is software, never written in this chat as the
+first answer.
 
 ## 2. Take one exit
 
@@ -45,7 +47,11 @@ thing.
    `pipeline-builder`. The word "pipeline", "stations" or "agents" in the request is no reason
    by itself, also under "Go": one small job, such as a text the user reads before it is used,
    goes to the builder for the smaller form. A test set → `test-set-builder`. A task that runs by itself (a Cowork
-   task, a scheduled run, a prompt for an agent that acts) → `agent-task-builder`. Everything
+   task, a scheduled run, a prompt for an agent that acts) → `agent-task-builder`, also when
+   plain code could do the job: a script written in this chat is untested software the user
+   would have to install and schedule. Exit 2 takes such a job only for a user who works in
+   Claude Code. No build without its builder: when the search asked the user something first,
+   the builder is loaded with their answer. Everything
    else → `prompt-builder`: a prompt, an assistant or system prompt, a prompt inside a script
    or bot, an image or video prompt, a Claude Design prompt, a Research prompt, a prompt for
    ChatGPT or another chat tool, Claude in a Slack channel.

@@ -446,6 +446,9 @@ Ask:
   it, fixed values (category lists, names, limits), what must never appear, the length (asked,
   never taken from samples), what to do with missing or odd input, one real example of the
   input.
+- Two facts owners leave out, asked whenever the job has a main rule: who or what the rule
+  does not hold for (a person or a group left alone, a customer with other terms, a day
+  off), and what happens when there is nothing to do.
 - A default never adds a step the owner has to do each time (a line to paste, a file to keep
   up). When a question is about how the owner's own material arrives (last week's figure, the
   notes, a file), the default is what the request and the attached files already show.
@@ -465,6 +468,8 @@ Build:
 - When you or the owner test what you built, the test runs in a fresh session that has seen
   neither this conversation nor the build, and the results are judged in another one, on a
   different model where one is at hand.
+- The thing produces what the owner listed and nothing beside it: no extra section, summary
+  or advice nobody asked for. An idea for more goes into one line of the hand-over.
 
 Check before handing over:
 - Go through every rule the owner stated, one by one, against the finished thing: each is in

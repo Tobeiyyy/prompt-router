@@ -4,6 +4,14 @@ What changed for you as a user, newest first.
 
 To update, see [Install](README.md#install).
 
+## 4.0.9 · 2026-12-18
+
+- A job that should run by itself every week is now built as a task Claude runs for you. Before, you often got a script to install yourself.
+- Such a task no longer keeps a memory file it does not need. Before it is built you are asked for every rule it decides by, where it runs and where the result goes. It arrives without blanks for you to fill in.
+- A pipeline is now built for the script or tool you already have. You are asked how that script hands text on and whether you can change it.
+- For a bot you are now asked who it must leave alone.
+- A skill gives one result unless you asked for a selection. A report holds only the parts you listed.
+
 ## 4.0.8 · 2026-12-17
 
 - If you order a pipeline for a job that one prompt does just as well, the plugin tells you so and gives you that prompt. This also holds when you open with "Go", where 4.0.7 built the needless pipeline.
