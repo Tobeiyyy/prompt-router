@@ -4,6 +4,11 @@ What changed for you as a user, newest first.
 
 To update, see [Install](README.md#install).
 
+## 4.0.11 · 2026-12-19
+
+- The plugin can be uploaded to claude.ai again. In 4.0.10 the router's description was longer than the 1024 characters claude.ai allows.
+- The trigger for an agent that only reminds you of something is out again for now.
+
 ## 4.0.10 · 2026-12-18
 
 - A skill you have built now also starts when you paste a note and ask for the result in other words.
