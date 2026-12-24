@@ -4,6 +4,11 @@ What changed for you as a user, newest first.
 
 To update, see [Install](README.md#install).
 
+## 4.0.12 · 2026-12-24
+
+- If a calculation depends on a rule you haven't mentioned, you are asked for it. Before, you could get a spreadsheet formula with a guessed rule.
+- For a task that runs by itself, you are now asked where the result should go and which other files it should keep, such as a history.
+
 ## 4.0.11 · 2026-12-19
 
 - The plugin can be uploaded to claude.ai again. In 4.0.10 the router's description was longer than the 1024 characters claude.ai allows.

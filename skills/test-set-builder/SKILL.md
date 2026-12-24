@@ -479,8 +479,10 @@ Hand over:
 Ask first:
 - Where it runs, when the request does not show it. The default for an owner without Claude
   Code is a scheduled task in Claude Cowork.
-- Where the result goes: the file and its name, replaced or added to on every run, and the
-  form of its lines when the owner reads them in a fixed form.
+- Where the result goes, a question of its own also when you have a default: the file and its
+  name, replaced or added to on every run, and the form of its lines when the owner reads them
+  in a fixed form. And every other file a run writes or adds a line to, such as a history of
+  past runs.
 - What the run writes when there is nothing to report.
 - Every rule the run decides by: what counts, from when, and who or what it does not hold for.
   Nobody is there to ask during a run.
