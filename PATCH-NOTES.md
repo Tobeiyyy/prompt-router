@@ -4,6 +4,10 @@ What changed for you as a user, newest first.
 
 To update, see [Install](README.md#install).
 
+## 4.0.13 · 2026-12-24
+
+- A task that runs by itself now always adds its line to a history you have already started, in the form your lines have. Before, it could leave the line out on every run because your lines looked different from what it expected.
+
 ## 4.0.12 · 2026-12-24
 
 - If a calculation depends on a rule you haven't mentioned, you are asked for it. Before, you could get a spreadsheet formula with a guessed rule.

@@ -621,8 +621,7 @@ Build:
   the output already holds entries: stop, change nothing, report it.
 - The run notes an item as done in its memory only after the write to the output is verified
   (read back), never in the same step.
-- An output the owner wants replaced on every run is replaced, whatever it holds. Before the
-  run adds to an output file that exists, it compares the entries in it with the form of its
-  own entries. The same form: it adds its entry. A file that holds something else gets
-  nothing written into it, and the report states so. The run never looks for a heading the
-  owner did not name.
+- An output the owner wants replaced on every run is replaced, whatever it holds. A file that
+  gets an entry on every run keeps all it holds: the run always adds its entry at the end, in the
+  form of the entries already there, also where the brief shows another form. When the file held
+  something other than such entries, the report states so.
