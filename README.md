@@ -2,7 +2,7 @@
 
 A Claude plugin for everything an AI follows: prompts, assistants, skills, pipelines, test sets and task briefs.
 
-You say what you want in one sentence. The plugin works out what kind of thing that should be and where it will run, checks whether something ready-made already does the job, asks only for the facts it cannot know, and then builds it.
+You describe your idea, in one sentence or with all the details. The plugin works out what kind of thing that should be and where it will run, checks whether something ready-made already does the job, asks only for the facts it cannot know, and then builds it.
 
 Up to version 3.3 this was one large skill called FLIP Prompt Architect. Version 4 splits it into eight small skills that install together as one plugin. The reasons, with the numbers, are in the [patch notes](PATCH-NOTES.md). Version 3.3 stays available under the tag [`v3.3`](../../tree/v3.3).
 
@@ -22,6 +22,11 @@ Up to version 3.3 this was one large skill called FLIP Prompt Architect. Version
 It also speaks up when nobody asked for a build. If your message shows that you do the same task again and again, it offers to set up the reusable thing, and you can tell it you only want this one result.
 
 ## How a request runs
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/how-a-request-runs-dark.svg">
+  <img alt="How a request runs: your idea goes to prompt-router, which decides the right form. For something new, tool-scout first looks for a ready-made tool. If one covers the job you get its name, otherwise one of five builders makes the finished thing. Software goes back to you as a request to paste into Claude Code; a bug fix or a feature does so without the search. A prompt you already have goes to prompt-fixer." src="docs/diagrams/how-a-request-runs-light.svg">
+</picture>
 
 1. **The first line names the form.** You read what it will build, why, and how to object: "I'll build this as a Claude Project, because you will use it every week. Tell me if you want a different kind of thing, or if you use a different tool such as ChatGPT."
 2. **It looks for something ready-made.** Before every build it runs a live search. If a tool covers the whole job, it builds nothing and names the tool.
