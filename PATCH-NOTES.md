@@ -4,6 +4,10 @@ What changed for you as a user, newest first.
 
 To update, see [Install](README.md#install).
 
+## 4.0.14 · 2026-12-25
+
+- If you ask for a bot, a form or a script whose replies nobody reads first, you are now asked what receives the reply and what should happen to messages it can't handle. Before, a request that sounded complete was built right away, and the result could fail without you noticing.
+
 ## 4.0.13 · 2026-12-24
 
 - A task that runs by itself now always adds its line to a history you have already started, in the form your lines have. Before, it could leave the line out on every run because your lines looked different from what it expected.

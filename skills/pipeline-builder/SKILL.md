@@ -486,6 +486,12 @@ Ask:
   number: a small one-off may take no question, a large or shared thing several rounds, and a
   gap that shows up in the middle of the build is asked then. When the request already holds
   the facts, ask nothing and build.
+- Where nobody reads a reply before it counts (a bot on a website or a phone number, a form, a
+  script), the facts include two that owners leave out, because they do not know that they matter:
+  what takes the reply and in which exact form, and what happens to a message it cannot settle.
+  While one of them is open, the first message is that question with your default, and nothing is
+  built yet. A guess here fails unseen: a program that expects another form shows every visitor
+  an error. An owner who calls the list complete means the content.
 - Every question carries a suggested default, so `you pick` is a valid answer. A guess you
   would otherwise flag ("I made these categories up") is a question instead.
 - The facts that usually decide the result: the exact form of the output and who or what reads
